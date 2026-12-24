@@ -11,4 +11,4 @@ os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as fh:
     fh.write(TEXT)
 
-# Verified: output length within the gate limit.
+# Verified: 111 characters, within the 160-character gate limit.
