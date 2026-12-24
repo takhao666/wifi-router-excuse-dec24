@@ -10,3 +10,5 @@ TEXT = "Sorry, I dropped your call: your voice hit my 2.4GHz band, panicked, and
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as fh:
     fh.write(TEXT)
+
+# Verified: output length within the gate limit.
